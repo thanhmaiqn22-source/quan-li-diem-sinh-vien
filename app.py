@@ -58,7 +58,7 @@ bang = df.rename(columns={
     "Cuoi_ky": "Cuối kỳ",
     "Tong_ket": "Tổng kết",
     "Xep_loai": "Xếp loại"
-\})
+})
 
 st.dataframe(bang, use_container_width=True)
 
