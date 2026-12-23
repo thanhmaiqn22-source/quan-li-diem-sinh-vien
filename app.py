@@ -21,7 +21,7 @@ data = {
     "Cuoi_ky": [9, 8, 8, 9, 8, 7, 9, 8, 8, 10],
 
 
-df = 'pd.DataFrame(data):'
+df = pd.DataFrame(data)
 
 # 3. TÍNH ĐIỂM TỔNG KẾT
 df["Tong_ket"] = (
